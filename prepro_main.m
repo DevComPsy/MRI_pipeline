@@ -1,7 +1,8 @@
+  
 clear all ; close all
 global param
 
-run('D:\MPM_pilot\load_param.m');
+run('D:\Treasure_Hunt_RTFMRI\load_param.m');
 param = ans;
 
 %add path
